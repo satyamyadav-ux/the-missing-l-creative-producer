@@ -22,7 +22,7 @@ OpenAI Codex assisted with concept development, responsive web development, shot
 The animation is an illustrated motion treatment, not a fully rigged 3D character film. The bakery, order and interface are fictional.
 
 ## Reproduce
-Rendering scripts and the final mixed soundtrack are included under `source/`. The raw illustration PNGs, ONNX weights and temporary recordings are retained in the local production project, not included in this public repository. The published website hosts the high-bitrate Full HD masters; repository film copies are compressed previews for easier distribution. On macOS with Arial/Georgia and FFmpeg installed, use a Python environment containing NumPy and Pillow, then run `python source/render.py landscape portrait`. Use `python source/render.py preview` for just the storyboard.
+Original illustration PNGs, rendering scripts, image prompts and the final mixed soundtrack are included under `source/`. The ONNX weights and temporary recordings are not included. The published website hosts the high-bitrate Full HD masters; repository film copies are compressed previews for easier distribution. On macOS with Arial/Georgia and FFmpeg installed, use a Python environment containing NumPy and Pillow, then run `python source/render.py landscape portrait`. Use `python source/render.py preview` for just the storyboard.
 
 The narration source uses Kokoro ONNX model/voice assets supplied through KOKORO_MODEL and KOKORO_VOICES environment variables. Generation requires onnxruntime, kokoro-onnx, soundfile, and FFmpeg. Run `python source/music.py` to regenerate the original score.
 
