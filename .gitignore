@@ -1,0 +1,9 @@
+.DS_Store
+source/voice/
+source/original-film.mp4
+source/original-score.m4a
+source/visual-*.mp4
+source/narrate.py
+source/update_site.py
+*.onnx
+voices.bin
